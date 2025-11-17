@@ -1,0 +1,18 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+      - master
+
+jobs:
+  run-ci:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+
+    - name: Run CI Script
+      run: echo "CI Pipeline Executed Successfully"
